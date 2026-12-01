@@ -140,22 +140,6 @@
             BIND(CONCAT(?group_id, ?person_id) AS ?graph_extension)
           }")
 
-(supply-allowed-group "user-preferences-writer"
-  :parameters ("graph_extension")
-  :query "PREFIX session: <http://mu.semte.ch/vocabularies/session/>
-          PREFIX ext: <http://mu.semte.ch/vocabularies/ext/>
-          PREFIX mu: <http://mu.semte.ch/vocabularies/core/>
-          PREFIX foaf: <http://xmlns.com/foaf/0.1/>
-          SELECT DISTINCT ?graph_extension WHERE {
-            <SESSION_ID> session:account ?account ;
-                         ext:sessionGroup ?group .
-            ?group mu:uuid ?group_id .
-            ?person foaf:account ?account ;
-                    mu:uuid ?person_id .
-            FILTER NOT EXISTS { <SESSION_ID> ext:originalSessionGroup ?original_group }
-            BIND(CONCAT(?group_id, ?person_id) AS ?graph_extension)
-          }")
-
 (grant (read)
        :to-graph public
        :for-allowed-group "public")
@@ -208,13 +192,9 @@
        :to-graph field-configuration
        :for-allowed-group "public")
 
-(grant (read)
-       :to-graph user-preferences
-       :for-allowed-group "user-preferences")
-
 (grant (read write)
        :to-graph user-preferences
-       :for-allowed-group "user-preferences-writer")
+       :for-allowed-group "user-preferences")
 
 (with-scope "http://services.semantic.works/sparql-endpoint-proxy"
   (grant (read)
