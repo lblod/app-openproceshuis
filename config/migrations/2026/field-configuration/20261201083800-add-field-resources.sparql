@@ -2,8 +2,6 @@ PREFIX mu:   <http://mu.semte.ch/vocabularies/core/>
 PREFIX oph:  <http://lblod.data.gift/vocabularies/openproceshuis/>
 PREFIX dct:  <http://purl.org/dc/terms/>
 PREFIX sh:   <http://www.w3.org/ns/shacl#>
-PREFIX form: <http://lblod.data.gift/vocabularies/forms/>
-PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 INSERT DATA {

@@ -38,6 +38,14 @@ defmodule Dispatcher do
     Proxy.forward conn, path, "http://cache/links/"
   end
 
+  match "/fields/*path", %{ accept: [:json], layer: :api } do
+    Proxy.forward conn, path, "http://cache/fields/"
+  end
+
+  match "/table-columns/*path", %{ accept: [:json], layer: :api } do
+    Proxy.forward conn, path, "http://resource/table-columns/"
+  end
+
   ###############################################################
   # API
   ###############################################################
