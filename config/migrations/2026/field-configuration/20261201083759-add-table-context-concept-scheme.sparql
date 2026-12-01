@@ -5,11 +5,11 @@ INSERT DATA {
   GRAPH <http://mu.semte.ch/graphs/public> {
     <http://lblod.data.gift/concept-schemes/26ea74b7-afa7-423a-9287-f39691697a6b> a skos:ConceptScheme ;
       mu:uuid "26ea74b7-afa7-423a-9287-f39691697a6b" ;
-      skos:prefLabel "Table contexts" .
+      skos:prefLabel "Field contexts" .
 
-    <http://data.lblod.info/id/table-contexts/f4565b98-6074-42bf-8b3c-5aeb491ec419> a skos:Concept ;
+    <http://data.lblod.info/id/field-contexts/f4565b98-6074-42bf-8b3c-5aeb491ec419> a skos:Concept ;
       mu:uuid "f4565b98-6074-42bf-8b3c-5aeb491ec419" ;
-      skos:prefLabel "Processes" ;
+      skos:prefLabel "Processes table" ;
       skos:inScheme <http://lblod.data.gift/concept-schemes/26ea74b7-afa7-423a-9287-f39691697a6b> ;
       skos:topConceptOf <http://lblod.data.gift/concept-schemes/26ea74b7-afa7-423a-9287-f39691697a6b> .
   }
