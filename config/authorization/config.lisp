@@ -172,6 +172,10 @@
        :to-graph error
        :for-allowed-group "admin")
 
+(grant (read)
+       :to-graph field-configuration
+       :for-allowed-group "public")
+
 (with-scope "http://services.semantic.works/sparql-endpoint-proxy"
   (grant (read)
          :to shared
@@ -297,3 +301,6 @@
 (define-graph error ("http://mu.semte.ch/graphs/errors")
   ("os:Error" -> _)
   ("oph:Error" -> _))
+
+(define-graph field-configuration ("http://mu.semte.ch/graphs/fields")
+  ("oph:Field" -> _))

@@ -1,0 +1,220 @@
+PREFIX mu:   <http://mu.semte.ch/vocabularies/core/>
+PREFIX oph:  <http://lblod.data.gift/vocabularies/openproceshuis/>
+PREFIX dct:  <http://purl.org/dc/terms/>
+PREFIX sh:   <http://www.w3.org/ns/shacl#>
+PREFIX form: <http://lblod.data.gift/vocabularies/forms/>
+PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
+PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
+
+INSERT DATA {
+  GRAPH <http://mu.semte.ch/graphs/public> {
+    <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> a oph:Field ;
+      mu:uuid "0d870fb8-ea88-56f3-8d62-12f16dc71b70" ;
+      dct:identifier "title" ;
+      oph:context "processes" ;
+      skos:prefLabel "Titel" ;
+      sh:order 1 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/8270d484-6da7-5f0c-b5c2-e67256824106> a oph:Field ;
+      mu:uuid "8270d484-6da7-5f0c-b5c2-e67256824106" ;
+      dct:identifier "description" ;
+      oph:context "processes" ;
+      skos:prefLabel "Beschrijving" ;
+      sh:order 2 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/b138b650-955b-5b7d-aaaa-d5f36677bef9> a oph:Field ;
+      mu:uuid "b138b650-955b-5b7d-aaaa-d5f36677bef9" ;
+      dct:identifier "organization" ;
+      oph:context "processes" ;
+      skos:prefLabel "Opgeladen door" ;
+      sh:order 3 ;
+      oph:category "Algemene informatie" ;
+      oph:resourcesPath "publisher.name" .
+
+    <http://data.lblod.info/id/fields/05b9349d-4e11-5088-a7d7-8938cc0a9761> a oph:Field ;
+      mu:uuid "05b9349d-4e11-5088-a7d7-8938cc0a9761" ;
+      dct:identifier "classification" ;
+      oph:context "processes" ;
+      skos:prefLabel "Relevant voor" ;
+      sh:order 4 ;
+      oph:category "Algemene informatie" ;
+      oph:resourcesPath "relevant-administrative-units.label" .
+
+    <http://data.lblod.info/id/fields/c0fbc704-8d7b-58ca-8702-d5d1fbd62fd3> a oph:Field ;
+      mu:uuid "c0fbc704-8d7b-58ca-8702-d5d1fbd62fd3" ;
+      dct:identifier "linkedConcept" ;
+      oph:context "processes" ;
+      skos:prefLabel "Gekoppeld aan inventaris" ;
+      sh:order 5 ;
+      oph:category "Link met procesinventaris" ;
+      oph:resourcesPath "linked-concept.title" .
+
+    <http://data.lblod.info/id/fields/b06f9d7a-248e-52f9-83e4-4f027f6fcf6e> a oph:Field ;
+      mu:uuid "b06f9d7a-248e-52f9-83e4-4f027f6fcf6e" ;
+      dct:identifier "processCategory" ;
+      oph:context "processes" ;
+      skos:prefLabel "Procescategorie" ;
+      sh:order 6 ;
+      oph:category "Link met procesinventaris" ;
+      oph:resourcesPath "linked-concept.process-groups.process-domains.process-categories.label" .
+
+    <http://data.lblod.info/id/fields/bcce1547-0c64-5bc5-b1f4-68b905f24f1a> a oph:Field ;
+      mu:uuid "bcce1547-0c64-5bc5-b1f4-68b905f24f1a" ;
+      dct:identifier "modified" ;
+      oph:context "processes" ;
+      skos:prefLabel "Laatst aangepast op" ;
+      sh:order 7 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/16440616-f5d5-57a4-a7e8-1d1ae3963dc4> a oph:Field ;
+      mu:uuid "16440616-f5d5-57a4-a7e8-1d1ae3963dc4" ;
+      dct:identifier "created" ;
+      oph:context "processes" ;
+      skos:prefLabel "Aangemaakt op" ;
+      sh:order 8 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/c076a8b9-93a2-5bf3-95b4-de7e8aefba1c> a oph:Field ;
+      mu:uuid "c076a8b9-93a2-5bf3-95b4-de7e8aefba1c" ;
+      dct:identifier "blueprint" ;
+      oph:context "processes" ;
+      skos:prefLabel "Blauwdruk" ;
+      sh:order 9 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/225b4164-9d1d-51ce-990e-6a92b85f46ed> a oph:Field ;
+      mu:uuid "225b4164-9d1d-51ce-990e-6a92b85f46ed" ;
+      dct:identifier "creator" ;
+      oph:context "processes" ;
+      skos:prefLabel "Via leverancier" ;
+      sh:order 10 ;
+      oph:category "Algemene informatie" ;
+      oph:resourcesPath "creator.name" .
+
+    <http://data.lblod.info/id/fields/22c4670c-4866-5d27-9c9b-4cab56510b28> a oph:Field ;
+      mu:uuid "22c4670c-4866-5d27-9c9b-4cab56510b28" ;
+      dct:identifier "processGroup" ;
+      oph:context "processes" ;
+      skos:prefLabel "Procesgroep" ;
+      sh:order 11 ;
+      oph:category "Link met procesinventaris" ;
+      oph:resourcesPath "linked-concept.process-groups.label" .
+
+    <http://data.lblod.info/id/fields/6ba99d69-8c3d-5a33-8e8c-4a654f9af0c3> a oph:Field ;
+      mu:uuid "6ba99d69-8c3d-5a33-8e8c-4a654f9af0c3" ;
+      dct:identifier "processDomain" ;
+      oph:context "processes" ;
+      skos:prefLabel "Procesdomein" ;
+      sh:order 12 ;
+      oph:category "Link met procesinventaris" ;
+      oph:resourcesPath "linked-concept.process-groups.process-domains.label" .
+
+    <http://data.lblod.info/id/fields/03be4c54-560f-5e2c-972e-4b9010f6a5e9> a oph:Field ;
+      mu:uuid "03be4c54-560f-5e2c-972e-4b9010f6a5e9" ;
+      dct:identifier "ipdcLpdcLink" ;
+      oph:context "processes" ;
+      skos:prefLabel "Link naar IPDC/LPDC" ;
+      sh:order 13 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/89528ef8-95bb-53b7-80a2-964f13e0b6c6> a oph:Field ;
+      mu:uuid "89528ef8-95bb-53b7-80a2-964f13e0b6c6" ;
+      dct:identifier "usedBy" ;
+      oph:context "processes" ;
+      skos:prefLabel "In gebruik" ;
+      sh:order 14 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/f0b38f32-df98-53c4-88c3-edba0a2be3b6> a oph:Field ;
+      mu:uuid "f0b38f32-df98-53c4-88c3-edba0a2be3b6" ;
+      dct:identifier "professionalData" ;
+      oph:context "processes" ;
+      skos:prefLabel "Bevat professionele gegevens" ;
+      sh:order 15 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/51bb15bb-3896-5362-8ac3-b3b0bff2b493> a oph:Field ;
+      mu:uuid "51bb15bb-3896-5362-8ac3-b3b0bff2b493" ;
+      dct:identifier "personalData" ;
+      oph:context "processes" ;
+      skos:prefLabel "Bevat persoonsgegevens" ;
+      sh:order 16 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/7771a5a1-8c55-50e2-b683-73b8adfd5077> a oph:Field ;
+      mu:uuid "7771a5a1-8c55-50e2-b683-73b8adfd5077" ;
+      dct:identifier "specialPersonalData" ;
+      oph:context "processes" ;
+      skos:prefLabel "Bevat bijzondere persoonsgegevens" ;
+      sh:order 17 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/eba39d74-cdc8-5a6b-909e-4781f9e54ee9> a oph:Field ;
+      mu:uuid "eba39d74-cdc8-5a6b-909e-4781f9e54ee9" ;
+      dct:identifier "availability" ;
+      oph:context "processes" ;
+      skos:prefLabel "Beschikbaarheid" ;
+      sh:order 18 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/e3578ec5-fcf6-53be-b236-1262af7993d6> a oph:Field ;
+      mu:uuid "e3578ec5-fcf6-53be-b236-1262af7993d6" ;
+      dct:identifier "integrity" ;
+      oph:context "processes" ;
+      skos:prefLabel "Integriteit" ;
+      sh:order 19 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/c8e2ceac-2b28-5ad2-a36d-19c2a5edb485> a oph:Field ;
+      mu:uuid "c8e2ceac-2b28-5ad2-a36d-19c2a5edb485" ;
+      dct:identifier "confidentiality" ;
+      oph:context "processes" ;
+      skos:prefLabel "Vertrouwelijkheid" ;
+      sh:order 20 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/6849371d-d11a-54f2-b1d5-be9b1fe8868f> a oph:Field ;
+      mu:uuid "6849371d-d11a-54f2-b1d5-be9b1fe8868f" ;
+      dct:identifier "informationAsset" ;
+      oph:context "processes" ;
+      skos:prefLabel "Informatie-asset" ;
+      sh:order 21 ;
+      oph:category "Informatie Klasse Bepaling" .
+
+    <http://data.lblod.info/id/fields/a45f2fa2-0bc4-541b-ab53-a953aa011c93> a oph:Field ;
+      mu:uuid "a45f2fa2-0bc4-541b-ab53-a953aa011c93" ;
+      dct:identifier "processEmail" ;
+      oph:context "processes" ;
+      skos:prefLabel "Emailadres proces" ;
+      sh:order 22 ;
+      oph:category "Algemene informatie" ;
+      oph:resourcesPath "email" .
+
+    <http://data.lblod.info/id/fields/b25dc73d-84b8-52d8-b20f-5463f9ad4315> a oph:Field ;
+      mu:uuid "b25dc73d-84b8-52d8-b20f-5463f9ad4315" ;
+      dct:identifier "authorityEmail" ;
+      oph:context "processes" ;
+      skos:prefLabel "Emailadres bestuur" ;
+      sh:order 23 ;
+      oph:category "Algemene informatie" ;
+      oph:resourcesPath "publisher.primary-site.contacts.email" .
+
+    <http://data.lblod.info/id/fields/d2d54138-9909-5acf-989e-3d519ee7458b> a oph:Field ;
+      mu:uuid "d2d54138-9909-5acf-989e-3d519ee7458b" ;
+      dct:identifier "diagramCount" ;
+      oph:context "processes" ;
+      skos:prefLabel "Aantal diagrammen" ;
+      sh:order 24 ;
+      oph:category "Algemene informatie" .
+
+    <http://data.lblod.info/id/fields/e103b5f8-61eb-5b42-b126-6ae99c320e9b> a oph:Field ;
+      mu:uuid "e103b5f8-61eb-5b42-b126-6ae99c320e9b" ;
+      dct:identifier "linkedBlueprint" ;
+      oph:context "processes" ;
+      skos:prefLabel "Gekoppeld aan blauwdruk" ;
+      sh:order 25 ;
+      oph:category "Algemene informatie" .
+  }
+}

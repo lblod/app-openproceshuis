@@ -1,0 +1,13 @@
+(in-package :mu-cl-resources)
+
+(define-resource field ()
+  :class (s-prefix "oph:Field")
+  :properties `((:key            :string  ,(s-prefix "dct:identifier"))
+                (:context        :string  ,(s-prefix "oph:context"))
+                (:label          :string  ,(s-prefix "skos:prefLabel"))
+                (:category       :string  ,(s-prefix "oph:category"))
+                (:order          :number  ,(s-prefix "sh:order"))
+                (:resources-path :string  ,(s-prefix "oph:resourcesPath")))
+  :resource-base (s-url "http://data.lblod.info/id/fields/")
+  :features '(include-uri)
+  :on-path "fields")
