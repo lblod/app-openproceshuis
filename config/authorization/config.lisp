@@ -302,5 +302,6 @@
   ("os:Error" -> _)
   ("oph:Error" -> _))
 
-(define-graph field-configuration ("http://mu.semte.ch/graphs/fields")
-  ("oph:Field" -> _))
+(define-graph field-configuration ("http://mu.semte.ch/graphs/field-configuration")
+  ("oph:Field" -> _)
+  ("oph:TableColumn" -> _))

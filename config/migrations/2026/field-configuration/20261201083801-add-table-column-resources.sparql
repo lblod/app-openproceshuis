@@ -7,7 +7,7 @@ PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
 
 INSERT DATA {
-  GRAPH <http://mu.semte.ch/graphs/public> {
+  GRAPH <http://mu.semte.ch/graphs/field-configuration> {
     <http://data.lblod.info/id/table-columns/e39312b5-5520-5d9d-a40c-a0b0dfd7fe9d> a oph:TableColumn ;
       mu:uuid "e39312b5-5520-5d9d-a40c-a0b0dfd7fe9d" ;
       oph:field <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
