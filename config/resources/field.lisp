@@ -3,7 +3,7 @@
 (define-resource field ()
   :class (s-prefix "oph:Field")
   :properties `((:key            :string  ,(s-prefix "dct:identifier"))
-                (:context        :string  ,(s-prefix "oph:context"))
+                (:context        :url     ,(s-prefix "oph:context"))
                 (:label          :string  ,(s-prefix "skos:prefLabel"))
                 (:category       :string  ,(s-prefix "oph:category"))
                 (:order          :number  ,(s-prefix "sh:order"))
