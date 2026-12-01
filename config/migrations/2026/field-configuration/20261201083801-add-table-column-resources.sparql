@@ -1,7 +1,6 @@
 PREFIX mu:   <http://mu.semte.ch/vocabularies/core/>
 PREFIX oph:  <http://lblod.data.gift/vocabularies/openproceshuis/>
 PREFIX dct:  <http://purl.org/dc/terms/>
-PREFIX sh:   <http://www.w3.org/ns/shacl#>
 PREFIX form: <http://lblod.data.gift/vocabularies/forms/>
 PREFIX xsd:  <http://www.w3.org/2001/XMLSchema#>
 PREFIX skos: <http://www.w3.org/2004/02/skos/core#>
@@ -11,232 +10,128 @@ INSERT DATA {
     <http://data.lblod.info/id/table-columns/e39312b5-5520-5d9d-a40c-a0b0dfd7fe9d> a oph:TableColumn ;
       mu:uuid "e39312b5-5520-5d9d-a40c-a0b0dfd7fe9d" ;
       oph:field <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
-      sh:order 1 ;
       oph:isSortable "true"^^xsd:boolean ;
       oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
       oph:isFixed "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/f6f3d305-bef4-50c6-8037-097cb48615ce> a oph:TableColumn ;
       mu:uuid "f6f3d305-bef4-50c6-8037-097cb48615ce" ;
       oph:field <http://data.lblod.info/id/fields/8270d484-6da7-5f0c-b5c2-e67256824106> ;
-      sh:order 2 ;
-      oph:isSortable "false"^^xsd:boolean ;
       form:help "Om plaats te besparen, wordt de beschrijving als tooltip getoond wanneer je met de muis over de titel beweegt." ;
       oph:tooltipFor <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
       oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
       oph:isFixed "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/c04839f3-0aa4-57e9-8e02-9b81c1766006> a oph:TableColumn ;
       mu:uuid "c04839f3-0aa4-57e9-8e02-9b81c1766006" ;
       oph:field <http://data.lblod.info/id/fields/b138b650-955b-5b7d-aaaa-d5f36677bef9> ;
-      sh:order 3 ;
       oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/f8790863-0dde-54c2-bf5b-a80230beb150> a oph:TableColumn ;
       mu:uuid "f8790863-0dde-54c2-bf5b-a80230beb150" ;
       oph:field <http://data.lblod.info/id/fields/05b9349d-4e11-5088-a7d7-8938cc0a9761> ;
-      sh:order 4 ;
       oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/c0774a42-e238-5fc8-8a6e-1aa85edf5ba9> a oph:TableColumn ;
       mu:uuid "c0774a42-e238-5fc8-8a6e-1aa85edf5ba9" ;
       oph:field <http://data.lblod.info/id/fields/c0fbc704-8d7b-58ca-8702-d5d1fbd62fd3> ;
-      sh:order 5 ;
       oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/88be7758-7528-594f-b296-88055e773cce> a oph:TableColumn ;
       mu:uuid "88be7758-7528-594f-b296-88055e773cce" ;
       oph:field <http://data.lblod.info/id/fields/b06f9d7a-248e-52f9-83e4-4f027f6fcf6e> ;
-      sh:order 6 ;
       oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/af98c9dd-9d5b-5ae2-ab81-34b2e9ea0829> a oph:TableColumn ;
       mu:uuid "af98c9dd-9d5b-5ae2-ab81-34b2e9ea0829" ;
       oph:field <http://data.lblod.info/id/fields/bcce1547-0c64-5bc5-b1f4-68b905f24f1a> ;
-      sh:order 7 ;
       oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isVisible "true"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/be300b8f-674c-53e5-9356-fc25f15ef010> a oph:TableColumn ;
       mu:uuid "be300b8f-674c-53e5-9356-fc25f15ef010" ;
       oph:field <http://data.lblod.info/id/fields/16440616-f5d5-57a4-a7e8-1d1ae3963dc4> ;
-      sh:order 8 ;
-      oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isSortable "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/926b3d32-8152-529d-8351-2e2277b4e2d4> a oph:TableColumn ;
       mu:uuid "926b3d32-8152-529d-8351-2e2277b4e2d4" ;
       oph:field <http://data.lblod.info/id/fields/c076a8b9-93a2-5bf3-95b4-de7e8aefba1c> ;
-      sh:order 9 ;
-      oph:isSortable "false"^^xsd:boolean ;
       form:help "Om plaats te besparen, wordt \"Blauwdruk\" als geel icoon getoond voor de titel." ;
-      oph:iconFor <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:iconFor <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> .
 
     <http://data.lblod.info/id/table-columns/15f05969-19d4-558c-9dd4-fe0212ed69f4> a oph:TableColumn ;
       mu:uuid "15f05969-19d4-558c-9dd4-fe0212ed69f4" ;
       oph:field <http://data.lblod.info/id/fields/225b4164-9d1d-51ce-990e-6a92b85f46ed> ;
-      sh:order 10 ;
-      oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isSortable "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/72c4ad39-8395-5462-ac0c-cdd97a61f2e2> a oph:TableColumn ;
       mu:uuid "72c4ad39-8395-5462-ac0c-cdd97a61f2e2" ;
       oph:field <http://data.lblod.info/id/fields/22c4670c-4866-5d27-9c9b-4cab56510b28> ;
-      sh:order 11 ;
-      oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isSortable "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/52792e7d-7052-5f4e-9d01-0774dc301397> a oph:TableColumn ;
       mu:uuid "52792e7d-7052-5f4e-9d01-0774dc301397" ;
       oph:field <http://data.lblod.info/id/fields/6ba99d69-8c3d-5a33-8e8c-4a654f9af0c3> ;
-      sh:order 12 ;
-      oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isSortable "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/3317a87b-7a0a-589f-9dd2-ab229e93c9bc> a oph:TableColumn ;
       mu:uuid "3317a87b-7a0a-589f-9dd2-ab229e93c9bc" ;
-      oph:field <http://data.lblod.info/id/fields/03be4c54-560f-5e2c-972e-4b9010f6a5e9> ;
-      sh:order 13 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/03be4c54-560f-5e2c-972e-4b9010f6a5e9> .
 
     <http://data.lblod.info/id/table-columns/57c8a1c1-dd12-521b-8b1f-50f4d1cadce6> a oph:TableColumn ;
       mu:uuid "57c8a1c1-dd12-521b-8b1f-50f4d1cadce6" ;
       oph:field <http://data.lblod.info/id/fields/89528ef8-95bb-53b7-80a2-964f13e0b6c6> ;
-      sh:order 14 ;
-      oph:isSortable "false"^^xsd:boolean ;
       form:help "Om plaats te besparen, wordt \"In gebruik\" als pilletje getoond naast de titel." ;
-      oph:iconFor <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:iconFor <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> .
 
     <http://data.lblod.info/id/table-columns/c24cb97f-6f6d-5423-8d62-dc4971e7ea37> a oph:TableColumn ;
       mu:uuid "c24cb97f-6f6d-5423-8d62-dc4971e7ea37" ;
-      oph:field <http://data.lblod.info/id/fields/f0b38f32-df98-53c4-88c3-edba0a2be3b6> ;
-      sh:order 15 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/f0b38f32-df98-53c4-88c3-edba0a2be3b6> .
 
     <http://data.lblod.info/id/table-columns/b9ffb76e-e512-550a-827c-9488fd79d759> a oph:TableColumn ;
       mu:uuid "b9ffb76e-e512-550a-827c-9488fd79d759" ;
-      oph:field <http://data.lblod.info/id/fields/51bb15bb-3896-5362-8ac3-b3b0bff2b493> ;
-      sh:order 16 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/51bb15bb-3896-5362-8ac3-b3b0bff2b493> .
 
     <http://data.lblod.info/id/table-columns/e8376174-a0a9-5903-8a6a-65ab2dee3d93> a oph:TableColumn ;
       mu:uuid "e8376174-a0a9-5903-8a6a-65ab2dee3d93" ;
-      oph:field <http://data.lblod.info/id/fields/7771a5a1-8c55-50e2-b683-73b8adfd5077> ;
-      sh:order 17 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/7771a5a1-8c55-50e2-b683-73b8adfd5077> .
 
     <http://data.lblod.info/id/table-columns/9732bf67-e4d7-59a3-900d-91198a606e07> a oph:TableColumn ;
       mu:uuid "9732bf67-e4d7-59a3-900d-91198a606e07" ;
-      oph:field <http://data.lblod.info/id/fields/eba39d74-cdc8-5a6b-909e-4781f9e54ee9> ;
-      sh:order 18 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/eba39d74-cdc8-5a6b-909e-4781f9e54ee9> .
 
     <http://data.lblod.info/id/table-columns/63427164-d8ba-5949-bc71-679eaa10536c> a oph:TableColumn ;
       mu:uuid "63427164-d8ba-5949-bc71-679eaa10536c" ;
-      oph:field <http://data.lblod.info/id/fields/e3578ec5-fcf6-53be-b236-1262af7993d6> ;
-      sh:order 19 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/e3578ec5-fcf6-53be-b236-1262af7993d6> .
 
     <http://data.lblod.info/id/table-columns/fe2d5701-2341-582e-b6e3-566316db6815> a oph:TableColumn ;
       mu:uuid "fe2d5701-2341-582e-b6e3-566316db6815" ;
-      oph:field <http://data.lblod.info/id/fields/c8e2ceac-2b28-5ad2-a36d-19c2a5edb485> ;
-      sh:order 20 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/c8e2ceac-2b28-5ad2-a36d-19c2a5edb485> .
 
     <http://data.lblod.info/id/table-columns/1fcbcc17-efa2-502f-ad11-a18c843bbaf8> a oph:TableColumn ;
       mu:uuid "1fcbcc17-efa2-502f-ad11-a18c843bbaf8" ;
-      oph:field <http://data.lblod.info/id/fields/6849371d-d11a-54f2-b1d5-be9b1fe8868f> ;
-      sh:order 21 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/6849371d-d11a-54f2-b1d5-be9b1fe8868f> .
 
     <http://data.lblod.info/id/table-columns/9ea7a514-ca3a-5bc8-a379-45930e9bec94> a oph:TableColumn ;
       mu:uuid "9ea7a514-ca3a-5bc8-a379-45930e9bec94" ;
       oph:field <http://data.lblod.info/id/fields/a45f2fa2-0bc4-541b-ab53-a953aa011c93> ;
-      sh:order 22 ;
-      oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isSortable "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/cadbdc69-58e2-50e7-8642-f849c4c18902> a oph:TableColumn ;
       mu:uuid "cadbdc69-58e2-50e7-8642-f849c4c18902" ;
       oph:field <http://data.lblod.info/id/fields/b25dc73d-84b8-52d8-b20f-5463f9ad4315> ;
-      sh:order 23 ;
-      oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:isSortable "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/cf300bdc-8965-520f-92ec-76f5b54424b3> a oph:TableColumn ;
       mu:uuid "cf300bdc-8965-520f-92ec-76f5b54424b3" ;
-      oph:field <http://data.lblod.info/id/fields/d2d54138-9909-5acf-989e-3d519ee7458b> ;
-      sh:order 24 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
+      oph:field <http://data.lblod.info/id/fields/d2d54138-9909-5acf-989e-3d519ee7458b> .
 
     <http://data.lblod.info/id/table-columns/72e6772f-2001-5566-8cc4-ebd3dc35b569> a oph:TableColumn ;
       mu:uuid "72e6772f-2001-5566-8cc4-ebd3dc35b569" ;
-      oph:field <http://data.lblod.info/id/fields/e103b5f8-61eb-5b42-b126-6ae99c320e9b> ;
-      sh:order 25 ;
-      oph:isSortable "false"^^xsd:boolean ;
-      oph:isDefault "false"^^xsd:boolean ;
-      oph:isVisible "false"^^xsd:boolean ;
-      oph:isFixed "false"^^xsd:boolean .
-  }
+      oph:field <http://data.lblod.info/id/fields/e103b5f8-61eb-5b42-b126-6ae99c320e9b> .
+}
 }
