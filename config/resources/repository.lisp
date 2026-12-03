@@ -26,3 +26,5 @@
 (add-prefix "dpv" "https://w3id.org/dpv#")
 (add-prefix "cpsv" "http://purl.org/vocab/cpsv#")
 (add-prefix "oph" "http://lblod.data.gift/vocabularies/openproceshuis/")
+(add-prefix "sh"   "http://www.w3.org/ns/shacl#")
+(add-prefix "form" "http://lblod.data.gift/vocabularies/forms/")
