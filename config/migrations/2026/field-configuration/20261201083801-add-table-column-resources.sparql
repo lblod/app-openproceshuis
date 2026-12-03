@@ -9,16 +9,14 @@ INSERT DATA {
       mu:uuid "e39312b5-5520-5d9d-a40c-a0b0dfd7fe9d" ;
       oph:field <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
       oph:isSortable "true"^^xsd:boolean ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isFixed "true"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/f6f3d305-bef4-50c6-8037-097cb48615ce> a oph:TableColumn ;
       mu:uuid "f6f3d305-bef4-50c6-8037-097cb48615ce" ;
       oph:field <http://data.lblod.info/id/fields/8270d484-6da7-5f0c-b5c2-e67256824106> ;
       form:help "Om plaats te besparen, wordt de beschrijving als tooltip getoond wanneer je met de muis over de titel beweegt." ;
       oph:tooltipFor <http://data.lblod.info/id/fields/0d870fb8-ea88-56f3-8d62-12f16dc71b70> ;
-      oph:isDefault "true"^^xsd:boolean ;
-      oph:isFixed "true"^^xsd:boolean .
+      oph:isDefault "true"^^xsd:boolean .
 
     <http://data.lblod.info/id/table-columns/c04839f3-0aa4-57e9-8e02-9b81c1766006> a oph:TableColumn ;
       mu:uuid "c04839f3-0aa4-57e9-8e02-9b81c1766006" ;

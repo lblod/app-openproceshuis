@@ -328,4 +328,5 @@
 
 (define-graph user-preferences ("http://mu.semte.ch/graphs/user-preferences/")
   ("oph:TableColumn" -> "sh:order")
+  ("oph:TableColumn" -> "oph:isFixed")
   ("oph:TableColumn" -> "oph:isVisible"))
