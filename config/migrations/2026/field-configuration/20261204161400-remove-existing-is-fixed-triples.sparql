@@ -1,0 +1,8 @@
+PREFIX oph: <http://lblod.data.gift/vocabularies/openproceshuis/>
+
+DELETE {
+  GRAPH ?g { ?tableColumn oph:isFixed ?value . }
+}
+WHERE {
+  GRAPH ?g { ?tableColumn oph:isFixed ?value . }
+}
