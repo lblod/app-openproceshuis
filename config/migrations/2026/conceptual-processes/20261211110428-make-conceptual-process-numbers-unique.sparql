@@ -1,0 +1,41 @@
+# Ten process numbers were used twice in the original inventory import (they were
+# already duplicated in the source Excel). One process of each pair gets a new number
+# (800-809, as in the updated Excel), above the highest number in use on every environment.
+
+PREFIX oph: <http://lblod.data.gift/vocabularies/openproceshuis/>
+PREFIX dct: <http://purl.org/dc/terms/>
+
+DELETE {
+  GRAPH <http://mu.semte.ch/graphs/inventory> {
+    ?process dct:identifier ?oldNumber ;
+             dct:modified ?oldModified .
+  }
+}
+INSERT {
+  GRAPH <http://mu.semte.ch/graphs/inventory> {
+    ?process dct:identifier ?newNumber ;
+             dct:modified ?now .
+  }
+}
+WHERE {
+  VALUES (?process ?oldNumber ?newNumber) {
+    (<http://data.lblod.info/conceptual-processes/820f0c76-4ce1-42fd-84f9-f59422c5d5fb> 688 800) # Beheer jeugdcentra en jeugdhuizen
+    (<http://data.lblod.info/conceptual-processes/1492f127-cb20-477a-951d-284e23467f8f> 695 801) # Verhuren van sportinfrastructuur
+    (<http://data.lblod.info/conceptual-processes/8bdb83ed-b8be-40eb-987f-52ce3b64412e> 716 802) # Beheren van regiovorming/fusies
+    (<http://data.lblod.info/conceptual-processes/b23d290e-ce71-4e31-b79b-759a9b846df8> 717 803) # Beheren van samenwerking intergemeentelijke samenwerkingsverbanden
+    (<http://data.lblod.info/conceptual-processes/4dff049d-6cc9-43a2-82f0-7bf692d9c5f7> 718 804) # Beheren van interbestuurlijke samenwerking
+    (<http://data.lblod.info/conceptual-processes/404b7ada-6a22-454d-888b-df303a539ac6> 719 805) # Beheren van afsprakennota, deontologische code mandatarissen
+    (<http://data.lblod.info/conceptual-processes/01cc7d65-a9a2-46c4-947f-08ee221f239d> 732 806) # Beheren van begraafplaatsen en in stand houden ervan
+    (<http://data.lblod.info/conceptual-processes/8ab013f4-6c70-4afe-ae4e-0a6bd4ff27bf> 685 807) # Behandelen van dossiers inzake de begeleiding van ondernemers
+    (<http://data.lblod.info/conceptual-processes/d0bbbc46-1e2b-41a5-9ef2-8dcf99beff2f> 742 808) # Bevorderen van de lokale economie
+    (<http://data.lblod.info/conceptual-processes/3b639cbd-7073-4bb9-bddd-dfb1781dd0e7> 686 809) # Behandelen van dossiers inzake de promotie van nieuwe economische concepten
+  }
+
+  GRAPH <http://mu.semte.ch/graphs/inventory> {
+    ?process a oph:ConceptueelProces ;
+             dct:identifier ?oldNumber ;
+             dct:modified ?oldModified .
+  }
+
+  BIND(NOW() AS ?now)
+}
