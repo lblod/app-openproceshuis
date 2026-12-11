@@ -13,7 +13,7 @@ EXCEL_COLS = {
     "Hoofdproces": "title",
 }
 
-OUTPUT_FOLDER = "../../../config/migrations/2025/conceptual-processes/"
+OUTPUT_FOLDER = "../../../config/migrations/2026/conceptual-processes/"
 
 PREFIXES = [
     "@prefix mu: <http://mu.semte.ch/vocabularies/core/> .",
@@ -55,6 +55,15 @@ def load_excel_data():
     df["domain"] = df["domain"].str.strip()
     df["group"] = df["group"].str.strip()
     df["title"] = df["title"].str.strip()
+
+    duplicate_numbers = sorted(
+        int(n) for n in df.loc[df["number"].duplicated(), "number"].unique()
+    )
+    if duplicate_numbers:
+        raise ValueError(
+            f"Process numbers must be unique, but these appear more than once: {duplicate_numbers}"
+        )
+
     return df
 
 
