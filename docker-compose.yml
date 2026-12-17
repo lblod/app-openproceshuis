@@ -359,7 +359,10 @@ services:
     logging: *default-logging
   anonymization:
     image: lblod/pii-identification-anonymization-service
+    labels:
+      - "logging=true"
     restart: always
+    logging: *default-logging
   modified:
     image: lblod/track-modified-service:0.2.0
     environment:

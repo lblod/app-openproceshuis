@@ -111,6 +111,7 @@ Different services from the stack handle different HTTP requests. The [mu-dispat
 - [file-service](https://github.com/mu-semtech/file-service)
 - [bpmn-service](https://github.com/lblod/openproceshuis-bpmn-service)
 - [visio-service](https://github.com/lblod/openproceshuis-visio-service)
+- [pii-identification-anonymization-service](https://github.com/lblod/pii-identification-anonymization-service) (finds and masks personal data in BPMN files before they are uploaded; needs about 1.3 GB of memory)
 - [account-detail-service](https://github.com/lblod/account-detail-service)
 - [delta-consumer](https://github.com/lblod/delta-consumer)
 - [acmidm-login-service](https://github.com/lblod/acmidm-login-service)
